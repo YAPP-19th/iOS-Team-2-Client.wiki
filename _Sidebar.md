@@ -1,5 +1,5 @@
 
-# [Home](https://github.com/boostcamp-2020/iOS-Team-2-Client/wiki)
+# [Home](https://github.com/YAPP-19th/iOS-Team-2-Client/wiki)
 
 ### Progress
 <details>
