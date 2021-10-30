@@ -35,7 +35,7 @@
 <details>
     <summary> 🖌️ UI 명세</summary>
 
-- [figma](https://www.figma.com/file/zNAnzUHVL7YDNjQ45lqxYY/%5BYAPP-iOS-2%ED%8C%80%5D-%ED%8C%80%EB%B9%8C%EB%94%A9-%EC%84%9C%EB%B9%84%EC%8A%A4?node-id=0%3A1)
+- [figma](https://www.figma.com/file/zNAnzUHVL7YDNjQ45lqxYY/%5BYAPP-iOS-2%ED%8C%80%5D-%ED%8C%80%EB%B9%8C%EB%94%A9-%EC%84%9C%EB%B9%84%EC%8A%A4?node-id=129%3A3661)
 
 </details>
 
