@@ -41,3 +41,4 @@
 
 - [참고자료](https://github.com/YAPP-19th/iOS-Team-2-Client/wiki/%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
 - [역할분담](https://github.com/YAPP-19th/iOS-Team-2-Client/wiki/%EC%97%AD%ED%95%A0%EB%B6%84%EB%8B%B4)
+- [API 명세](http://3.37.75.75:8080/swagger-ui/index.html)
